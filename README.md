@@ -7,15 +7,19 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.greyghst.my.id/"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ranggaajisatria"><strong>LinkedIn</strong></a>
+  <a href="https://portfolio.greyghst.my.id/"><img src="https://img.shields.io/badge/PORTFOLIO-315D9E?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ranggaajisatria"><img src="https://img.shields.io/badge/LINKEDIN-0B8F6A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
 
 <p align="center">
-  <strong>From ideas to systems.</strong>
-  <br>
+  <samp>HARDWARE &nbsp;·&nbsp; DATA &nbsp;·&nbsp; CODE</samp>
+</p>
+
+<h3 align="center">From ideas to systems.</h3>
+
+<p align="center">
   <em>Learning by building experiments, tools, and practical solutions.</em>
 </p>

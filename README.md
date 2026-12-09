@@ -1,24 +1,21 @@
-<h1 align="center">Hi, I'm Rangga</h1>
+<h1 align="center">Hi, I'm Rangga.</h1>
 
 <p align="center">
-  Electronics and Instrumentation student at <b>Universitas Gadjah Mada</b><br>
-  Exploring AI, automation, and instrumentation systems.
+  Electronics and Instrumentation student at <strong>Universitas Gadjah Mada</strong>.
+  <br>
+  Interested in AI, industrial IoT, electronics, and software development.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ranggaajisatria"><img src="https://img.shields.io/badge/linkedin-0B8F6A.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio.greyghst.my.id/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ranggaajisatria"><strong>LinkedIn</strong></a>
 </p>
 
 ---
 
 <p align="center">
-  <i>Learning by building small experiments, tools, and systems.</i>
+  <strong>From ideas to systems.</strong>
+  <br>
+  <em>Learning by building experiments, tools, and practical solutions.</em>
 </p>
-
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=greyghstt&layout=compact&theme=vue-dark&hide_border=true" />
-    </td>
-  </tr>
-</table>

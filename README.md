@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Rangga.</h1>
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="840" alt="Hi, I'm Rangga. From ideas to systems.">
+</p>
 
 <p align="center">
   Electronics and Instrumentation student at <strong>Universitas Gadjah Mada</strong>.
@@ -7,19 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.greyghst.my.id/"><img src="https://img.shields.io/badge/PORTFOLIO-315D9E?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio.greyghst.my.id/"><img src="./assets/portfolio.svg" width="154" height="38" alt="Visit my portfolio"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/ranggaajisatria"><img src="https://img.shields.io/badge/LINKEDIN-0B8F6A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-</p>
-
----
-
-<p align="center">
-  <samp>HARDWARE &nbsp;·&nbsp; DATA &nbsp;·&nbsp; CODE</samp>
-</p>
-
-<h3 align="center">From ideas to systems.</h3>
-
-<p align="center">
-  <em>Learning by building experiments, tools, and practical solutions.</em>
+  <a href="https://www.linkedin.com/in/ranggaajisatria"><img src="./assets/linkedin.svg" width="154" height="38" alt="Connect on LinkedIn"></a>
 </p>
